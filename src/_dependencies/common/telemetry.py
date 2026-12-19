@@ -16,6 +16,10 @@
 ``setup_logging_cloud`` (облачные функции) и ``setup_logging_to_console``
 (локальный/докерный запуск бота). Без ``OTEL_EXPORTER_OTLP_ENDPOINT`` ничего не
 происходит: логи остаются в stdout/stderr, как раньше.
+
+С ``opentelemetry-sdk`` 1.46.0 logs-API переехал в ``opentelemetry.logs`` и
+``opentelemetry.sdk.logs``, а публичный ``LoggingHandler`` из SDK удалили — мост
+stdlib ``logging`` → OTLP берём из ``opentelemetry-instrumentation-logging``.
 """
 
 from __future__ import annotations
@@ -23,10 +27,11 @@ from __future__ import annotations
 import logging
 import os
 
-from opentelemetry._logs import set_logger_provider
-from opentelemetry.exporter.otlp.proto.grpc._log_exporter import OTLPLogExporter
-from opentelemetry.sdk._logs import LoggerProvider, LoggingHandler
-from opentelemetry.sdk._logs.export import BatchLogRecordProcessor
+from opentelemetry.exporter.otlp.proto.grpc.log_exporter import OTLPLogExporter
+from opentelemetry.instrumentation.logging.handler import LoggingHandler
+from opentelemetry.logs import set_logger_provider
+from opentelemetry.sdk.logs import LoggerProvider
+from opentelemetry.sdk.logs.export import BatchLogRecordProcessor
 from opentelemetry.sdk.resources import Resource
 
 #: Имя сервиса по умолчанию (стрим в сервисе Логи, если OTEL_SERVICE_NAME пуст).
@@ -64,8 +69,8 @@ def attach_otlp_handler(root_logger: logging.Logger, level: int, stream_default:
     Читает из окружения ``OTEL_EXPORTER_OTLP_ENDPOINT`` и ``OTEL_SERVICE_NAME``
     (последняя — с дефолтом :data:`DEFAULT_SERVICE_NAME`), настраивает провайдер
     через :func:`configure_telemetry` и вешает на ``root_logger``
-    ``opentelemetry.sdk._logs.LoggingHandler`` — он пересылает записи в OTLP,
-    не мешая обычным stdout/stderr-хендлерам.
+    :class:`LoggingHandler` — он пересылает записи в OTLP, не мешая обычным
+    stdout/stderr-хендлерам.
 
     Args:
         root_logger: логгер, к которому добавляется OTLP-хендлер.
@@ -89,7 +94,9 @@ def attach_otlp_handler(root_logger: logging.Logger, level: int, stream_default:
     # порядок хендлеров не должен влиять на то, видит ли OTLP-хендлер поле.
     from _dependencies.common.log_context import StreamNameFilter
 
-    otlp_handler = LoggingHandler(level=level)
+    # log_code_attributes=True — сохранить code.file.path / code.function.name /
+    # code.line.number, как было в удалённом из SDK LoggingHandler.
+    otlp_handler = LoggingHandler(level=level, log_code_attributes=True)
     otlp_handler.addFilter(StreamNameFilter(stream_default))
     root_logger.addHandler(otlp_handler)
 

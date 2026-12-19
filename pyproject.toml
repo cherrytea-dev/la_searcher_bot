@@ -20,6 +20,7 @@ dependencies = [
     "vk-api>=11.10.1",
     "opentelemetry-sdk>=1.29,<2",
     "opentelemetry-exporter-otlp-proto-grpc>=1.29,<2",
+    "opentelemetry-instrumentation-logging>=0.67b2,<0.68",
 ]
 [dependency-groups]
 
