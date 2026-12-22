@@ -3161,14 +3161,14 @@ wheels = [
 
 [[package]]
 name = "types-cffi"
-version = "2.1.0.20261122"
+version = "2.1.0.20261217"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "types-setuptools" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ac/c3/99349b9bc6be145146fcfc0c0de7ffe3c8bc7cb530402b2d0fa906fcc911/types_cffi-2.1.0.20261122.tar.gz", hash = "sha256:6525d3c871f6346718d90204c3bef93861b1732531ea18582015a12474a625fb", size = 18190, upload-time = "2026-11-22T09:00:53.152Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/95/c3/4b1f03b2817bcfeb582bec273825d60bbe430b4940b075980c77630f4be9/types_cffi-2.1.0.20261217.tar.gz", hash = "sha256:957b045e5f8241878c9f309b14893256ef463f08e6ec42ef985e6a71bc21e10d", size = 18303, upload-time = "2026-12-17T07:53:11.846Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/24/3d/9d87c8b7114ac948599f9b2314cc51ce592b3a108da85852cf6453fcd3e8/types_cffi-2.1.0.20261122-py3-none-any.whl", hash = "sha256:db8c1354c9b3ebfc15f724a2c224883ead71573df244604be5ef333c4d5e6aca", size = 20538, upload-time = "2026-11-22T09:00:52.399Z" },
+    { url = "https://files.pythonhosted.org/packages/e8/f4/a515f575b5b328b62ae86c49d97efdf82cb1909634687dabcc97bb530943/types_cffi-2.1.0.20261217-py3-none-any.whl", hash = "sha256:8c142887936e46d64c33e72e2d6b54f355db716f03685792534a3e15871c4e1b", size = 20599, upload-time = "2026-12-17T07:53:10.961Z" },
 ]
 
 [[package]]
