@@ -12,26 +12,36 @@ updates:
     groups:
       # Порядок групп важен: зависимость попадает в первую подходящую группу.
       #
+      # Заглушки typeshed (types-*) версионируются как X.Y.Z.<дата релиза>, и обычный
+      # апдейт меняет только этот 4-й сегмент. Dependabot считает major/minor/patch
+      # по первым трём, поэтому такой апдейт не классифицируется ни как major, ни как
+      # minor/patch: semver-правила групп с update-types его просто отклоняют, и в них
+      # он не попадает. Поэтому у dev-types фильтра по update-types нет: берём types-*
+      # любого вида одним PR.
+      #
+      # ВАЖНО: группа без patterns (в specificity-движке Dependabot её вес = 500)
+      # перебивает шаблон с wildcard ("types-*" = 92). Поэтому types-* сначала уходили
+      # в development-major/production-major, там отбраковывались по update-types как
+      # «не major» и вылезали отдельными PR мимо dev-types. Исключаем их из мажорных
+      # групп, чтобы они доходили до dev-types.
+      dev-types:
+        applies-to: version-updates
+        patterns:
+          - "types-*"
       # Мажоры отдельно и раздельно по типу зависимости: их все равно смотреть руками.
       production-major:
         applies-to: version-updates
         dependency-type: "production"
         update-types:
           - "major"
+        exclude-patterns:
+          - "types-*"
       development-major:
         applies-to: version-updates
         dependency-type: "development"
         update-types:
           - "major"
-      # Заглушки typeshed (types-*) версионируются как X.Y.Z.<дата релиза>, и обычный
-      # апдейт меняет только этот 4-й сегмент. Dependabot считает major/minor/patch
-      # по первым трём, поэтому такие апдейты не попадают ни в minor, ни в patch и
-      # вылезают отдельными PR мимо группы с update-types.
-      # Поэтому здесь фильтра по update-types нет: берём types-* любого вида одним PR.
-      # Мажоры types-* до этой группы перехватывают группы выше.
-      dev-types:
-        applies-to: version-updates
-        patterns:
+        exclude-patterns:
           - "types-*"
       # Все minor/patch - одним PR: у них общий uv.lock, и по отдельности они конфликтуют
       # друг с другом, а каждый прогон CI - это docker compose + serial pytest.
