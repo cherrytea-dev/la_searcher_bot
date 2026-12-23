@@ -3161,23 +3161,23 @@ wheels = [
 
 [[package]]
 name = "types-cffi"
-version = "2.1.0.20261122"
+version = "2.1.0.20261220"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "types-setuptools" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ac/c3/99349b9bc6be145146fcfc0c0de7ffe3c8bc7cb530402b2d0fa906fcc911/types_cffi-2.1.0.20261122.tar.gz", hash = "sha256:6525d3c871f6346718d90204c3bef93861b1732531ea18582015a12474a625fb", size = 18190, upload-time = "2026-11-22T09:00:53.152Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ca/c7/638d15d819b817a72c9f5dc75073833abf1e0c2b20910be6a140a1759aa1/types_cffi-2.1.0.20261220.tar.gz", hash = "sha256:1eeb1daa8e28be3887eaba06da6bd36999929fd021a32cf9889d48375022f8ef", size = 18314, upload-time = "2026-12-20T07:18:19.47Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/24/3d/9d87c8b7114ac948599f9b2314cc51ce592b3a108da85852cf6453fcd3e8/types_cffi-2.1.0.20261122-py3-none-any.whl", hash = "sha256:db8c1354c9b3ebfc15f724a2c224883ead71573df244604be5ef333c4d5e6aca", size = 20538, upload-time = "2026-11-22T09:00:52.399Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/06/324ed9120ff9dd06d44847ed7fce11ce392c803114c43f93d7fe56655b8b/types_cffi-2.1.0.20261220-py3-none-any.whl", hash = "sha256:1249db797a95276903bae58d968a6efa914e0d8871cec7fe1611eeb609e6761f", size = 20606, upload-time = "2026-12-20T07:18:18.579Z" },
 ]
 
 [[package]]
 name = "types-colorama"
-version = "0.4.15.20260508"
+version = "0.4.15.20261216"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/be/d5/4870d88c6c87adf786ef33d674cbf82b3a2d5fcbe6deec29282cff80e8b3/types_colorama-0.4.15.20260508.tar.gz", hash = "sha256:3a8916039e57452bd21f57e674e1f221ca9e4f319893c5e3bbd37b845c27d8e6", size = 10638, upload-time = "2026-05-08T04:47:14.593Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ef/95/582868a0fb6e03e93f1576f3e296a6a07171afa7bcca91d5c26ee1265b4d/types_colorama-0.4.15.20261216.tar.gz", hash = "sha256:adc5c63dc3942cc4b45cdae832b87f25ec629998660937316e73321b0d7c20bb", size = 10782, upload-time = "2026-12-16T12:57:44.331Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/56/33/a3449e3e93c43861b92d0a93ed4ea5505756463e507625812cfb29c91c7a/types_colorama-0.4.15.20260508-py3-none-any.whl", hash = "sha256:b0c39908a3e5171ef1f8bf3d59fae082e9eaff3a19ca49b6d640b83f78cff61c", size = 10755, upload-time = "2026-05-08T04:47:13.761Z" },
+    { url = "https://files.pythonhosted.org/packages/08/26/fb27a0bb86b4fb48c07ee53f0da3f9761b05d0fd99348f33b7ac38491650/types_colorama-0.4.15.20261216-py3-none-any.whl", hash = "sha256:f86423895475e256667cc354c38d223815f85db52e9de420dc4a2897d5284d4c", size = 10789, upload-time = "2026-12-16T12:57:43.676Z" },
 ]
 
 [[package]]
@@ -3194,11 +3194,11 @@ wheels = [
 
 [[package]]
 name = "types-psycopg2"
-version = "2.9.21.20261030"
+version = "2.9.21.20261206"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/99/9d/3d22bd79e5777d6bb11042d5853cfe41617e40aebea5272b048aef070872/types_psycopg2-2.9.21.20261030.tar.gz", hash = "sha256:7850716d731d6bf45c53f2d26179e2bcf7273d1d3acfd56b0201adc1dec4ba20", size = 27973, upload-time = "2026-10-30T07:50:27.642Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/98/57/372a4f09a02b727eda0b8d933b15595641edaf2c219fccb47148f22fdab0/types_psycopg2-2.9.21.20261206.tar.gz", hash = "sha256:3e15a99387f71d395cb2b8b60022a403b4d7e077448ee3250ccfb38279f0ecf3", size = 28123, upload-time = "2026-12-06T09:35:32.461Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8f/23/eb7f937f9f9346097a31d243b74cc3d23e4d8cc777916cef4a89bfafa6b5/types_psycopg2-2.9.21.20261030-py3-none-any.whl", hash = "sha256:e51ed54722bc7bc3cfb635a8623d9915d1816ed789c926c40b5f61d5f417a4ab", size = 25041, upload-time = "2026-10-30T07:50:26.781Z" },
+    { url = "https://files.pythonhosted.org/packages/0f/27/916670b1564904b34b911d203c0f5c3a0a00b6d6ee9ed77756535bb2ce1e/types_psycopg2-2.9.21.20261206-py3-none-any.whl", hash = "sha256:8ff2bfe533f58c1c4df7f8ef6992284eaf0f90651cb69372a1d523096819ed32", size = 25055, upload-time = "2026-12-06T09:35:31.548Z" },
 ]
 
 [[package]]
@@ -3225,20 +3225,20 @@ wheels = [
 
 [[package]]
 name = "types-python-dateutil"
-version = "2.9.0.20261122"
+version = "2.9.0.20261218"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9c/e1/061ae807e1d0dc1cd54ae2b43e04bbda4faa80d5ce2b81ed1bedd34d2c27/types_python_dateutil-2.9.0.20261122.tar.gz", hash = "sha256:1db0012e9e63028891e36fd8a9f685dc4e8cf89353fbefcf6b1eb55538e9f7ed", size = 17919, upload-time = "2026-11-22T08:59:23.569Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d6/a8/198cc98b1de96bad5e157ae8fb7a0f39961683a84a742c51cabba37495c3/types_python_dateutil-2.9.0.20261218.tar.gz", hash = "sha256:3fb5733ef1a632cbd01c478d7e73c545acc5e4734a877525c7c7f6178e28c6e9", size = 18164, upload-time = "2026-12-18T07:27:16.965Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a1/46/38042f56835e926128d129e1d327bef8bf3803ec791af393f9f5e827bc96/types_python_dateutil-2.9.0.20261122-py3-none-any.whl", hash = "sha256:c2c257d7ce04f8ede622bb2452223461ee3016872f59d2351522723073e226ff", size = 18519, upload-time = "2026-11-22T08:59:22.835Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/8f/7b1807b78255ec433788bb13eb48fe6b8faa5174162f9d9091eb3ff02f71/types_python_dateutil-2.9.0.20261218-py3-none-any.whl", hash = "sha256:0f2e3c95d47b7dec3071c0426ab80db2a4f9ddda1e4ce84169a01782bff497ec", size = 18566, upload-time = "2026-12-18T07:27:16.221Z" },
 ]
 
 [[package]]
 name = "types-pyyaml"
-version = "6.0.12.20261206"
+version = "6.0.12.20261220"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/31/dd/e2571f7849bb0c7f9ce9f0808cce71474d88a270d9144096acb060102c11/types_pyyaml-6.0.12.20261206.tar.gz", hash = "sha256:1acf26554738b7149f32e6ee4337cbee0ac2223d385f8369fdfb0c2c6b70a44e", size = 19114, upload-time = "2026-12-06T09:35:27.316Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/15/2448ba21f33c8a1b1eef7fdc2626dee3064bf46c0d285def28b110db4b8e/types_pyyaml-6.0.12.20261220.tar.gz", hash = "sha256:3b04312cb013424b07765f8ab386cd26b5e2b7f22026afe2ea74e3992726067e", size = 19436, upload-time = "2026-12-20T07:17:30.204Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fe/99/a59d343930592abb2e520c22d5c4538e71f62772cfe0f94b8d9061ffed9d/types_pyyaml-6.0.12.20261206-py3-none-any.whl", hash = "sha256:ff9edf01ca2e513a10bfee745e6be045dc4e835491ecb4b2c55b583bfc6675a6", size = 21375, upload-time = "2026-12-06T09:35:26.401Z" },
+    { url = "https://files.pythonhosted.org/packages/36/78/3c3a46c49bddee9391e86f327088e5a052f188d47f92b5e1b91a7f82ab3f/types_pyyaml-6.0.12.20261220-py3-none-any.whl", hash = "sha256:d64bf06d1c034cfbf3c9abebefdb3df3432511e21703a2225322b1d7f973feee", size = 21498, upload-time = "2026-12-20T07:17:29.359Z" },
 ]
 
 [[package]]
